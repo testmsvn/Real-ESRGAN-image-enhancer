@@ -15,7 +15,7 @@ from enhancer import APP_DATA_DIR, ImageValidationError, enhance_image, load_val
 
 
 st.set_page_config(
-    page_title="AI Image Enhancer - Real-ESRGAN",
+    page_title="Phong to anh",
     page_icon="✨",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -26,7 +26,6 @@ st.markdown(
       [data-testid="stHeader"], [data-testid="stToolbar"], footer { visibility: hidden; height: 0; }
       .block-container { padding: 1rem 2rem 1rem; max-width: 1600px; }
       h1 { font-size: 1.55rem !important; margin: 0 0 .15rem !important; }
-      [data-testid="stCaptionContainer"] { margin-bottom: .6rem; }
       [data-testid="stHorizontalBlock"] { align-items: stretch; gap: 1.2rem; }
       [data-testid="stColumn"] { min-width: 0; }
       [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child {
@@ -50,8 +49,7 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-st.title("AI Image Enhancer - Real-ESRGAN")
-st.caption("Xử lý ảnh trên máy chủ của ứng dụng bằng Real-ESRGAN")
+st.title("Phong to anh")
 
 
 def _png_bytes(image) -> bytes:
