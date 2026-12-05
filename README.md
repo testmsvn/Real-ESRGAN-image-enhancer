@@ -5,7 +5,7 @@ A Streamlit image upscaler powered by Real-ESRGAN. Uploaded images are processed
 ## Requirements
 
 - Python 3.10 or newer
-- The pinned CPU PyTorch wheels in `requirements.txt` work on the current Python 3.12 machine. To use a supported NVIDIA GPU in another setup, install the matching PyTorch and torchvision CUDA wheels from the official PyTorch selector, then install the remaining packages from `requirements.txt`.
+- `requirements.txt` selects compatible CPU PyTorch, NumPy, and OpenCV versions for Python 3.10 through 3.14. To use a supported NVIDIA GPU, install the matching PyTorch and torchvision CUDA wheels from the official PyTorch selector, then install the remaining packages from `requirements.txt`.
 
 ## Install and run
 
@@ -37,7 +37,7 @@ The build must run on Windows because PyInstaller does not cross-compile Windows
 
 GitHub Pages only hosts static websites, while this app needs Python and Real-ESRGAN. To run it online from a GitHub repository, deploy it with [Streamlit Community Cloud](https://share.streamlit.io/):
 
-1. Push this project to a GitHub repository. Keep `app.py`, `enhancer.py`, `requirements.txt`, and `runtime.txt` at the repository root. `runtime.txt` selects Python 3.12 to match the pinned CPU PyTorch and NumPy dependencies. The model weights are downloaded when first needed and should not be committed.
+1. Push this project to a GitHub repository. Keep `app.py`, `enhancer.py`, and `requirements.txt` at the repository root. The CPU dependency versions are selected for the Python runtime configured for the app. The model weights are downloaded when first needed and should not be committed.
 2. Sign in to Streamlit Community Cloud with GitHub and choose **Create app**.
 3. Select the repository and branch, set the main file to `app.py`, then deploy.
 
