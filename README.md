@@ -37,7 +37,7 @@ The build must run on Windows because PyInstaller does not cross-compile Windows
 
 GitHub Pages only hosts static websites, while this app needs Python and Real-ESRGAN. To run it online from a GitHub repository, deploy it with [Streamlit Community Cloud](https://share.streamlit.io/):
 
-1. Push this project to a GitHub repository. Keep `app.py`, `enhancer.py`, and `requirements.txt` at the repository root. The CPU dependency versions are selected for the Python runtime configured for the app. The model weights are downloaded when first needed and should not be committed.
+1. Push this project to a GitHub repository. Keep `app.py`, `enhancer.py`, `requirements.txt`, and `packages.txt` at the repository root. `packages.txt` installs the system OpenCV library needed on Streamlit Cloud. The CPU dependency versions are selected for the Python runtime configured for the app. The model weights are downloaded when first needed and should not be committed.
 2. Sign in to Streamlit Community Cloud with GitHub and choose **Create app**.
 3. Select the repository and branch, set the main file to `app.py`, then deploy.
 
