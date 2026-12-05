@@ -1,4 +1,4 @@
-# Phong to anh
+# Phóng ảnh
 
 A Streamlit image upscaler powered by Real-ESRGAN. Uploaded images are processed on the machine running the app and are not sent to an external inference service. The model weights download from the official [Real-ESRGAN v0.1.0 GitHub release](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.1.0) the first time the model is loaded.
 

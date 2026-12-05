@@ -15,7 +15,7 @@ from enhancer import APP_DATA_DIR, ImageValidationError, enhance_image, load_val
 
 
 st.set_page_config(
-    page_title="Phong to anh",
+    page_title="Phóng ảnh",
     page_icon="✨",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -24,8 +24,7 @@ st.markdown(
     """
     <style>
       [data-testid="stHeader"], [data-testid="stToolbar"], footer { visibility: hidden; height: 0; }
-      .block-container { padding: 1rem 2rem 1rem; max-width: 1600px; }
-      h1 { font-size: 1.55rem !important; margin: 0 0 .15rem !important; }
+      .block-container { padding: .4rem 2rem 1rem; max-width: 1600px; }
       [data-testid="stHorizontalBlock"] { align-items: stretch; gap: 1.2rem; }
       [data-testid="stColumn"] { min-width: 0; }
       [data-testid="stHorizontalBlock"] > [data-testid="stColumn"]:first-child {
@@ -41,7 +40,7 @@ st.markdown(
         padding: .25rem .65rem; font-size: .78rem; font-weight: 600; margin: .1rem 0 .7rem; }
       .resolution-line { color: #4b5563; font-size: .84rem; margin: .15rem 0 .45rem; }
       @media (max-width: 850px) {
-        .block-container { padding: .7rem .8rem 1rem; }
+        .block-container { padding: .4rem .8rem 1rem; }
         [data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
         [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] { flex: 1 1 100%; }
       }
@@ -49,7 +48,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-st.title("Phong to anh")
 
 
 def _png_bytes(image) -> bytes:
