@@ -1,0 +1,13 @@
+.venv/
+.venv-build/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+models/*.pth
+models/*.part
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
